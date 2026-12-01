@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" Id="76ffba9a-04b8-4868-9db2-f1c3d4bd0b43" />
+  <Project Path="OrdersAPI/OrdersAPI.csproj" />
+  <Project Path="ProductsAPI/ProductsAPI.csproj" />
+  <Project Path="Shared/Shared.csproj" Id="74cc9c73-dfff-4777-b562-8f122bc15e0d" />
+</Solution>
